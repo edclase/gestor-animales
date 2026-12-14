@@ -1,3 +1,227 @@
 <resources>
+    <!-- Todos los textos visibles de la app. Ninguna pantalla escribe textos a mano. -->
     <string name="app_name">SOS Animales</string>
+
+    <!-- Acciones comunes -->
+    <string name="accion_aceptar">Aceptar</string>
+    <string name="accion_cancelar">Cancelar</string>
+    <string name="accion_reintentar">Reintentar</string>
+    <string name="accion_volver">Volver</string>
+    <string name="accion_cerrar_sesion">Cerrar sesión</string>
+    <string name="accion_guardar">Guardar</string>
+    <string name="accion_guardando">Guardando…</string>
+    <string name="accion_guardar_cita">Guardar cita</string>
+    <string name="accion_nueva_cita">Nueva cita</string>
+    <string name="accion_registrar_comida">Registrar comida</string>
+    <string name="si">Sí</string>
+    <string name="no">No</string>
+    <string name="sesion_cerrada">Has cerrado sesión</string>
+
+    <!-- Secciones (título y descripción de la tarjeta del dashboard) -->
+    <string name="seccion_inicio">Inicio</string>
+    <string name="seccion_inicio_desc">Resumen del día</string>
+    <string name="seccion_animales">Animales</string>
+    <string name="seccion_animales_desc">Fichas de los perros</string>
+    <string name="seccion_paseos">Paseos</string>
+    <string name="seccion_paseos_desc">Checklist del día</string>
+    <string name="seccion_alimentacion">Alimentación</string>
+    <string name="seccion_alimentacion_desc">Registro de comidas</string>
+    <string name="seccion_cuidados">Cuidados</string>
+    <string name="seccion_cuidados_desc">Duchas y otras tareas</string>
+    <string name="seccion_salud">Salud y vacunas</string>
+    <string name="seccion_salud_desc">Vacunas y medicación</string>
+    <string name="seccion_citas">Citas</string>
+    <string name="seccion_citas_desc">Veterinario, paseo, ducha y consulta</string>
+    <string name="seccion_historial">Historial</string>
+    <string name="seccion_historial_desc">Todo lo que ha pasado</string>
+    <plurals name="pendientes">
+        <item quantity="one">%d pendiente</item>
+        <item quantity="other">%d pendientes</item>
+    </plurals>
+
+    <!-- Estados de carga -->
+    <string name="estado_cargando">Cargando</string>
+    <string name="estado_error_titulo">Algo ha fallado</string>
+    <string name="estado_vacio_titulo">Nada que mostrar</string>
+    <string name="estado_vacio">Todavía no hay nada por aquí</string>
+
+    <!-- Errores -->
+    <string name="error_conflicto">La operación choca con los datos actuales</string>
+    <string name="error_no_encontrado">No se ha encontrado lo que buscabas</string>
+    <string name="error_credenciales">Correo o contraseña incorrectos</string>
+    <string name="error_sin_conexion">No se puede conectar con el servidor. Revisa tu conexión.</string>
+    <string name="error_formulario">Revisa los campos marcados</string>
+    <string name="error_desconocido">Ha ocurrido un error inesperado</string>
+    <string name="error_cargar_animales">No se han podido cargar los animales</string>
+    <string name="error_cita_conflicto">%1$s ya tiene una cita a esa hora. Elige otra.</string>
+    <string name="error_cita_no_encontrado">Alguno de los datos elegidos ya no existe. Vuelve a intentarlo.</string>
+
+    <!-- Validación de formularios -->
+    <string name="validacion_correo_vacio">Escribe tu correo</string>
+    <string name="validacion_correo_formato">El correo no es válido</string>
+    <string name="validacion_contrasena_vacia">Escribe tu contraseña</string>
+    <string name="validacion_contrasena_corta">Mínimo %1$d caracteres</string>
+    <string name="validacion_animal">Elige un animal</string>
+    <string name="validacion_alimento">Indica el alimento</string>
+    <string name="validacion_cantidad">Indica la cantidad</string>
+    <string name="validacion_cantidad_rango">Entre 1 y %1$d gramos</string>
+    <string name="validacion_hora">Elige la hora</string>
+    <string name="validacion_tipo_cita">Elige el tipo de cita</string>
+    <string name="validacion_veterinario">Elige un veterinario</string>
+    <string name="validacion_fecha_hora">Elige fecha y hora</string>
+    <string name="validacion_fecha_pasada">La cita no puede ser en el pasado</string>
+    <string name="validacion_duracion">Indica los minutos</string>
+    <string name="validacion_duracion_rango">Entre 1 y %1$d minutos</string>
+
+    <!-- Fechas relativas -->
+    <string name="fecha_hoy">Hoy</string>
+    <string name="fecha_manana">Mañana</string>
+    <string name="fecha_ayer">Ayer</string>
+    <string name="fecha_en_dias">En %1$d días</string>
+    <string name="fecha_hace_dias">Hace %1$d días</string>
+
+    <!-- Formatos de fila reutilizados -->
+    <string name="item_animal_hora">%1$s · %2$s</string>
+    <string name="item_tipo_animal">%1$s · %2$s</string>
+
+    <!-- Login -->
+    <string name="login_subtitulo">Gestor de paseos, cuidados y salud de la protectora</string>
+    <string name="login_correo">Correo</string>
+    <string name="login_contrasena">Contraseña</string>
+    <string name="login_mostrar_contrasena">Mostrar contraseña</string>
+    <string name="login_ocultar_contrasena">Ocultar contraseña</string>
+    <string name="login_entrar">Entrar</string>
+    <string name="login_entrando">Entrando…</string>
+    <string name="login_demo">Demo: vale cualquier correo válido con una contraseña de 4 caracteres o más. La contraseña «error» simula unas credenciales incorrectas.</string>
+    <string name="login_bienvenida">¡Hola, %1$s! Has iniciado sesión</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_saludo">¡Hola, %1$s!</string>
+    <string name="dashboard_saludo_anonimo">¡Hola!</string>
+    <string name="dashboard_resumen">Resumen de hoy</string>
+    <string name="dashboard_secciones">Secciones</string>
+    <string name="resumen_paseos">Paseos pendientes</string>
+    <string name="resumen_vacunas">Vacunas esta semana</string>
+    <string name="resumen_comidas">Comidas por dar</string>
+    <string name="resumen_cifra_desc">%1$s: %2$s</string>
+
+    <!-- Animales -->
+    <string name="filtro_disponibles">Disponibles</string>
+    <string name="filtro_adoptados">Adoptados</string>
+    <string name="filtro_todos">Todos</string>
+    <string name="animales_vacio">No hay animales con este filtro</string>
+    <string name="animal_adoptado">Adoptado</string>
+    <string name="animal_disponible">Disponible para adopción</string>
+    <string name="animal_con_chip">Con chip</string>
+    <string name="animal_sin_chip">Sin chip</string>
+    <string name="animal_tiene_chip">Tiene chip</string>
+    <string name="animal_alergias_corto">Alergias: %1$s</string>
+    <string name="animal_con_medicacion">Con medicación</string>
+    <string name="animal_sin_alergias">Sin alergias ni medicación</string>
+
+    <!-- Ficha del animal -->
+    <string name="titulo_ficha_animal">Ficha del animal</string>
+    <string name="detalle_estado">%1$s · %2$s</string>
+    <string name="bloque_salud">Salud</string>
+    <string name="bloque_chip">Chip</string>
+    <string name="bloque_alimentacion">Alimentación</string>
+    <string name="bloque_vacunas">Vacunas</string>
+    <string name="dato_alergias">Alergias</string>
+    <string name="dato_medicamentos">Medicamentos</string>
+    <string name="dato_numero">Número</string>
+    <string name="dato_nombre_registrado">Nombre registrado</string>
+    <string name="dato_titular">Titular</string>
+    <string name="dato_dni_titular">DNI del titular</string>
+    <string name="dato_pasaporte">Pasaporte</string>
+    <string name="ninguna_conocida">Ninguna conocida</string>
+    <string name="ninguno">Ninguno</string>
+    <string name="sin_dieta">Sin dieta registrada</string>
+    <string name="sin_vacunas">Sin vacunas registradas</string>
+    <string name="alimento_valor">%1$s (%2$s)</string>
+    <string name="tabla_vacuna">Vacuna</string>
+    <string name="tabla_fecha">Fecha</string>
+    <string name="tabla_dosis">Dosis</string>
+
+    <!-- Paseos -->
+    <string name="paseos_titulo">Paseos de hoy</string>
+    <string name="paseos_progreso">%1$d de %2$d completados. Toca una fila para marcarla.</string>
+    <string name="paseos_vacio">Hoy no hay paseos programados</string>
+    <string name="paseo_subtitulo">%1$d min con %2$s</string>
+    <string name="paseo_completado_msg">Paseo de %1$s completado</string>
+    <string name="paseo_pendiente_msg">Paseo de %1$s marcado como pendiente</string>
+    <string name="grupo_manana">Mañana</string>
+    <string name="grupo_tarde">Tarde</string>
+
+    <!-- Alimentación -->
+    <string name="comidas_titulo">Comidas de hoy</string>
+    <string name="comidas_progreso">%1$d de %2$d dadas</string>
+    <string name="comidas_vacio">No hay comidas registradas hoy</string>
+    <string name="comida_gramos">%1$d g</string>
+    <string name="comida_dada_msg">Comida de %1$s dada</string>
+    <string name="comida_pendiente_msg">Comida de %1$s marcada como pendiente</string>
+    <string name="comida_guardada_msg">Comida de %1$s guardada</string>
+    <string name="nueva_comida_titulo">Registrar comida</string>
+    <string name="nueva_comida_texto">Programa una comida para un animal</string>
+    <string name="campo_animal">Animal</string>
+    <string name="campo_alimento">Alimento</string>
+    <string name="campo_alimento_ejemplo">Ej.: pienso adulto</string>
+    <string name="campo_cantidad">Cantidad (gramos)</string>
+    <string name="campo_hora_valor">Hora: %1$s</string>
+    <string name="dialogo_hora_comida">Hora de la comida</string>
+
+    <!-- Cuidados -->
+    <string name="cuidados_titulo">Duchas y otras tareas</string>
+    <string name="cuidados_pendientes">%1$d pendientes para hoy</string>
+    <string name="cuidados_todo_hecho">Todo hecho por hoy</string>
+    <string name="cuidados_vacio">No hay tareas de cuidado</string>
+    <string name="cuidado_ducha">Ducha</string>
+    <string name="cuidado_cepillado">Cepillado</string>
+    <string name="cuidado_unas">Corte de uñas</string>
+    <string name="cuidado_oidos">Limpieza de oídos</string>
+    <string name="cuidado_hecho_msg">%1$s de %2$s hecho</string>
+    <string name="cuidado_pendiente_msg">%1$s de %2$s marcado como pendiente</string>
+    <string name="grupo_proximos">Próximos días</string>
+
+    <!-- Salud -->
+    <string name="salud_titulo">Salud y vacunas</string>
+    <string name="salud_texto">%1$d vacunas programadas · %2$d tratamientos activos</string>
+    <string name="salud_vacio">Sin vacunas ni medicación pendientes</string>
+    <string name="salud_proximas_vacunas">Próximas vacunas</string>
+    <string name="salud_medicacion">Medicación activa</string>
+    <string name="vacuna_subtitulo">%1$s · dosis %2$d</string>
+    <string name="medicacion_hasta">Hasta el %1$s</string>
+    <string name="medicacion_continua">Tratamiento continuo</string>
+
+    <!-- Citas -->
+    <string name="citas_titulo">Citas</string>
+    <string name="citas_texto">%1$d próximas · veterinario, paseo, ducha y consulta</string>
+    <string name="citas_vacio">No hay citas. Pide una con el botón «Nueva cita».</string>
+    <string name="cita_subtitulo">%1$s · %2$d min</string>
+    <string name="cita_guardada_msg">Cita guardada para %1$s</string>
+    <string name="tipo_cita_paseo">Paseo</string>
+    <string name="tipo_cita_ducha">Ducha</string>
+    <string name="tipo_cita_consulta">Consulta</string>
+    <string name="tipo_cita_otro">Otra</string>
+    <string name="nueva_cita_titulo">Nueva cita</string>
+    <string name="nueva_cita_texto">Veterinario, paseo, ducha o consulta</string>
+    <string name="campo_tipo_cita">Tipo de cita</string>
+    <string name="campo_veterinario">Veterinario</string>
+    <string name="veterinario_opcion">%1$s · %2$s</string>
+    <string name="campo_fecha">Fecha</string>
+    <string name="campo_hora">Hora</string>
+    <string name="campo_duracion">Duración (minutos)</string>
+    <string name="dialogo_hora_cita">Hora de la cita</string>
+
+    <!-- Historial -->
+    <string name="historial_titulo">Historial</string>
+    <string name="historial_texto">Lo último que ha pasado en la protectora</string>
+    <string name="historial_vacio">Todavía no hay actividad</string>
+    <string name="historial_grupo">%1$s · %2$s</string>
+    <string name="historial_hora_seccion">%1$s · %2$s</string>
+    <string name="evento_paseo">Paseo de %1$s completado (%2$s min)</string>
+    <string name="evento_comida">Comida de %1$s: %2$s</string>
+    <string name="evento_cuidado">%1$s de %2$s</string>
+    <string name="evento_salud">Vacuna %1$s puesta a %2$s</string>
+    <string name="evento_cita">%1$s de %2$s</string>
+    <string name="evento_animal">Ingreso de %1$s en la protectora</string>
 </resources>

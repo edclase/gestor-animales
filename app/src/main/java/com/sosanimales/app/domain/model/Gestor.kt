@@ -4,7 +4,7 @@ import java.time.LocalDate
 import java.time.LocalDateTime
 import java.time.LocalTime
 
-// Modelos del gestor de paseos, cuidados y salud. De momento solo los usan los repositorios fake.
+// Modelos del gestor de paseos, cuidados y salud.
 
 data class Sesion(
     val nombre: String,
@@ -30,12 +30,7 @@ data class Comida(
     val dada: Boolean
 )
 
-enum class TipoCuidado(val etiqueta: String) {
-    DUCHA("Ducha"),
-    CEPILLADO("Cepillado"),
-    UNAS("Corte de uñas"),
-    OIDOS("Limpieza de oídos")
-}
+enum class TipoCuidado { DUCHA, CEPILLADO, UNAS, OIDOS }
 
 data class TareaCuidado(
     val id: Int,
@@ -56,22 +51,33 @@ data class Medicacion(
     val nombreAnimal: String,
     val medicamento: String,
     val pauta: String,
+    /** null = tratamiento sin fecha de fin. */
     val hasta: LocalDate?
 )
 
-/** Tipo de evento del historial. Cada uno se pinta con el color e icono de su sección. */
+data class DatosSalud(
+    val vacunas: List<VacunaProxima>,
+    val medicacion: List<Medicacion>
+)
+
+/** Qué tipo de acción fue. En pantalla cada tipo se pinta con el color e icono de su sección. */
 enum class TipoEvento { PASEO, COMIDA, CUIDADO, SALUD, CITA, ANIMAL }
 
+/**
+ * Entrada del historial. [animal] y [detalle] son datos; la frase completa
+ * ("Paseo de Toby completado") la monta la capa de presentación desde strings.xml.
+ */
 data class EventoHistorial(
     val fechaHora: LocalDateTime,
     val tipo: TipoEvento,
-    val texto: String
+    val animal: String,
+    val detalle: String
 )
 
 data class ResumenDia(
     val paseosPendientes: Int,
     val paseosTotales: Int,
-    val vacunasProximas: Int,
+    val vacunasEstaSemana: Int,
     val comidasPendientes: Int,
     val cuidadosPendientes: Int
 )
